@@ -1,0 +1,8 @@
+Part,Type,Quantity,Unit price (USD),Line total (USD),Link,Vendor,Funding,Notes
+800 mah batteries,Part,1,23.99,23.99,https://www.amazon.com/Blomiky-Rechargeable-Batteries-Charger-Quadcopter/dp/B0DXVN6XD6/ref=sr_1_7?crid=2UOIZ24051SEU&dib=eyJ2IjoiMSJ9.6zAFQtvESWf4V92eABC0QozY9uVlM1ZrFLKzVmHWJ09ToJcgu0_LeG1-9ldZvAuMHg2thDxOxBjVPe7F_0GiaCpx2EAzcuz2DA-g0ja0qCgT-IEqrxYBikVFj4Qk0wZ7aPVt1V61AyD5pLGeWlLVk4fjjqDPXheoyQdTCG2VMREWcncSCtDa0PKYoFnJ7N2Csp-OFwZa9sjDCrbr4LcxgteCVfIJmvXtSOGvHrl63cs2-uWjH8HHTvm7yLjV8WGamUVSl8wYQVaTnBBKe_ca5BEQO9pNhunUk9sgOgd995c.oa6Z5TnWcE1X_0hLGWjmQ6Uics7VSkT4U6EPjZ4ZH8E&dib_tag=se&keywords=1s+battery+600+700+800&qid=1796738780&sprefix=1s+battery+600+700+800%2Caps%2C139&sr=8-7,Amazon,Grant,
+Silicone wire,Part,1,10.48,10.48,https://www.amazon.com/dp/B01N010XA1?niid=nl_cl_lst_a_1_0&ref_=nl_cl_lst_a_1_0&nrid=XC41NM287HXX0J0D5WDV&th=1,Amazon,Grant,
+Glue,Part,1,12.49,12.49,https://www.amazon.com/cart/add-to-cart/ref=dp_start-bbf_1_glance,Amazon,Grant,
+Copper tape,Part,1,13.98,13.98,https://www.amazon.com/gp/product/B07FLX2594/ref=ewc_pr_img_2?smid=A3UK200DRL19VZ&psc=1,Amazon,Grant,
+JLCPCB order,Part,1,27.52,27.52,https://cart.jlcpcb.com/quote?spm=jlcpcb.Public.2006,JLCPCB,Grant,
+LCSC order,Part,1,68.64,68.64,https://www.lcsc.com/cart?spm=wm.mxq.ssl.gwc___wm.bjg.btn.cre&lcsc_vid=RFBdUgVeQlRWUQJSTwUMUQFVFgBcVQICEQRcUQcEE1MxVlNfQVdYU1NTQ1ZYUjsOAxUeFF5JWBYZEEoKFBINSQcJGk4NBhADEA4cHkteQ1lADxALGw%3D%3D,LCSC,Grant,x2 for if something breaks
+Total,,,,157.10,,,,
